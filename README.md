@@ -29,6 +29,16 @@ The repository includes the database definition and data/query scripts. The samp
 | `queries-and-sample-data.sql` | Sample data and project queries |
 | `report-pt-PT.docx` | Original academic report in PT-PT |
 
+## Project Structure
+
+```text
+sql-database-project/
+├── schema.sql
+├── queries-and-sample-data.sql
+├── report-pt-PT.docx
+└── README.md
+```
+
 ## Skills Demonstrated
 
 - Relational database design
